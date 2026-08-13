@@ -8,7 +8,7 @@
           "red": "0x2E",
           "green": "0x1A",
           "blue": "0x1A",
-          "alpha": "0.620"
+          "alpha": "0.720"
         }
       }
     },
@@ -20,7 +20,7 @@
           "red": "0x2E",
           "green": "0x1A",
           "blue": "0x1A",
-          "alpha": "0.620"
+          "alpha": "0.720"
         }
       },
       "appearances": [
@@ -38,7 +38,7 @@
           "red": "0xF3",
           "green": "0xEA",
           "blue": "0xDF",
-          "alpha": "0.600"
+          "alpha": "0.680"
         }
       },
       "appearances": [
